@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "prismcv": {
+      "url": "https://prismcv.com/api/mcp/assistant"
+    }
+  }
+}

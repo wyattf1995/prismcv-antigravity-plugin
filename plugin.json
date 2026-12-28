@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "prismcv",
+  "displayName": "PrismCV",
+  "version": "1.0.3",
+  "description": "Check a resume against a pasted job description, save improved resume versions, and privately track job applications in PrismCV.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Endpaper Labs LLC",
+    "url": "https://endpaperlabs.com"
+  },
+  "homepage": "https://prismcv.com/assistants",
+  "repository": "https://github.com/wyattf1995/prismcv-antigravity-plugin",
+  "keywords": [
+    "resume",
+    "cv",
+    "ats",
+    "resume-checker",
+    "job-applications",
+    "application-tracker",
+    "career"
+  ],
+  "suggestedPrompts": [
+    "Check my resume against a job description I paste and tell me what to fix first.",
+    "Help me privately track a job role I plan to apply for in PrismCV.",
+    "List my tracked PrismCV applications and tell me what next steps are coming up."
+  ]
+}
